@@ -2,7 +2,7 @@
 
 **An interactive Excel sales analytics dashboard built on a 2025 beverage sales dataset.**
 
-![Dashboard](Screenshots/01_Dashboard.png)
+![Dashboard](https://github.com/abubakkaru8-collab/Beverage-Sales-Analytics/blob/6e0939064092131c96b1f7a3d323d1698be60fbf/Screenshot%202026-12-19%20221938.png)
 
 ---
 
